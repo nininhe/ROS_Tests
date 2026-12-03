@@ -6,7 +6,9 @@ def num_callback(data): # rosmsg info std_msgs/Int16
     # print("Direct: ", data, " / ", "Sub Objects: ", data.data)
     # MANIPULATE DATA
     number = data.data #data.data is our date value. in the publisher, data is equal to 14.
-    number = 
+    number + 10 # we can manipulate the data by adding random numbers at the variable that contains the data original value (it doesnt change)
+    print(number)
+
 def listener():
 
     # In ROS, nodes are uniquely named. If two nodes with the same
