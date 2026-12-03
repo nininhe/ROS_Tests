@@ -3,8 +3,10 @@ import rospy
 from std_msgs.msg import Int16
 
 def num_callback(data): # rosmsg info std_msgs/Int16
-    print("Direct: ", data, " / ", "Sub Objects: ", data.data)
-
+    # print("Direct: ", data, " / ", "Sub Objects: ", data.data)
+    # MANIPULATE DATA
+    number = data.data #data.data is our date value. in the publisher, data is equal to 14.
+    number = 
 def listener():
 
     # In ROS, nodes are uniquely named. If two nodes with the same
