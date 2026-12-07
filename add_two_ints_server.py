@@ -18,3 +18,8 @@ def add_two_ints_server():
 
 if __name__ == "__main__":
     add_two_ints_server()
+
+# at ROS, when you run "rosrun pkg_name add_two_ints_server.py" in the terminal, you must receive the information:
+# Ready to receive two ints.
+# when these ints are received by the add_two_ints_client.py service, it'll appear:
+# Returning [a + b = sum]
